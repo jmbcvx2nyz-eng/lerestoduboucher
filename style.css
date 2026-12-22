@@ -1,7 +1,7 @@
-@font-face{font-family:Caslon;src:url(assets/titre.woff2) format('woff2');font-display:swap}
-@font-face{font-family:Cormorant;src:url(assets/italique.woff2) format('woff2');font-weight:500;font-style:italic;font-display:swap}
-@font-face{font-family:DM;src:url(assets/sans.woff2) format('woff2');font-display:swap}
-@font-face{font-family:DM;src:url(assets/demi.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Caslon;src:url(./titre.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Cormorant;src:url(./italique.woff2) format('woff2');font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:DM;src:url(./sans.woff2) format('woff2');font-display:swap}
+@font-face{font-family:DM;src:url(./demi.woff2) format('woff2');font-weight:600;font-display:swap}
 :root{--paper:#f8f4eb;--sand:#eee5d7;--ink:#1b1714;--black:#0c0b0b;--red:#b71928;--darkred:#89101c;--gold:#efc47d;--scarlet:#f23b3e;--line:#d4cbbb;--cap:96px;--frame:min(90%,1660px);--wrap:min(84%,1440px);--serif:Caslon,'Times New Roman',serif;--ease:cubic-bezier(.22,.69,.22,1)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:var(--cap);background:var(--black);-webkit-text-size-adjust:100%}
